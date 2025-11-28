@@ -111,6 +111,14 @@ export const FONT_METADATA: Record<number, FontMetadata> = {
     },
     private: true,
   },
+  [FONT_FAMILY.Helvethaica]: {
+    metrics: {
+      unitsPerEm: 4096,
+      ascender: 1786,
+      descender: -541,
+      lineHeight: 1.25,
+    },
+  },
   [FONT_FAMILY_FALLBACKS.Xiaolai]: {
     metrics: {
       unitsPerEm: 1000,
